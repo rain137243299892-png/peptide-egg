@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>肽鸡蛋 - 营养新时代</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans SC', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.15) 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .pulse-ring {
+            animation: pulse-ring 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 20px rgba(249, 115, 22, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(249, 115, 22, 0); }
+        }
+    </style>
+<base target="_blank">
+</head>
+<body class="bg-gray-50 overflow-x-hidden">
+
+    <!-- 导航栏 -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="text-2xl font-black text-orange-600">肽鸡蛋</div>
+                    <div class="ml-2 text-xs text-gray-500 border border-gray-300 px-2 py-0.5 rounded">科技营养</div>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#advantage" class="text-gray-700 hover:text-orange-600 transition">核心优势</a>
+                    <a href="#science" class="text-gray-700 hover:text-orange-600 transition">科学原理</a>
+                    <a href="#comparison" class="text-gray-700 hover:text-orange-600 transition">营养对比</a>
+                    <a href="#crowd" class="text-gray-700 hover:text-orange-600 transition">适用人群</a>
+                </div>
+                <button onclick="alert('请联系客服订购：400-XXX-XXXX')" class="bg-orange-600 text-white px-6 py-2 rounded-full hover:bg-orange-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                    立即订购
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 bg-gradient-to-br from-orange-500 via-orange-600 to-red-700 overflow-hidden">
+        <div class="absolute inset-0 hero-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-white">
+                    <div class="inline-block bg-white/20 backdrop-blur-md px-4 py-2 rounded-full text-sm mb-6 border border-white/30">
+                        🥚  revolutionary nutrition technology
+                    </div>
+                    <h1 class="text-5xl lg:text-7xl font-black mb-6 leading-tight">
+                        肽鸡蛋<br>
+                        <span class="text-yellow-300">营养新时代</span>
+                    </h1>
+                    <p class="text-xl text-orange-100 mb-8 leading-relaxed">
+                        采用革命性生物酶解技术，将大分子蛋白转化为小分子活性肽，<br/>
+                        吸收率提升300%，开启蛋白质营养新纪元。
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button onclick="alert('客服热线：400-XXX-XXXX')" class="bg-white text-orange-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-xl pulse-ring">
+                            立即咨询购买
+                        </button>
+                        <button onclick="document.getElementById('science').scrollIntoView({behavior: 'smooth'})" class="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition">
+                            了解科技原理
+                        </button>
+                    </div>
+                    <div class="mt-8 flex items-center space-x-6 text-sm text-orange-100">
+                        <span class="flex items-center"><svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>易吸收</span>
+                        <span class="flex items-center"><svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>低过敏</span>
+                        <span class="flex items-center"><svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>高活性</span>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-white/20 rounded-full blur-3xl"></div>
+                    <div class="relative bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 float-animation">
+                        <div class="aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-yellow-200 to-orange-300 flex items-center justify-center text-9xl shadow-inner">
+                            🥚
+                        </div>
+                        <div class="mt-6 grid grid-cols-3 gap-4 text-center text-white">
+                            <div class="bg-white/10 rounded-lg p-3">
+                                <div class="text-2xl font-bold">300%</div>
+                                <div class="text-xs opacity-80">吸收率提升</div>
+                            </div>
+                            <div class="bg-white/10 rounded-lg p-3">
+                                <div class="text-2xl font-bold"><500Da</div>
+                                <div class="text-xs opacity-80">分子量</div>
+                            </div>
+                            <div class="bg-white/10 rounded-lg p-3">
+                                <div class="text-2xl font-bold">98%</div>
+                                <div class="text-xs opacity-80">消化率</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心优势 -->
+    <section id="advantage" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black text-gray-900 mb-4">为什么选择<span class="gradient-text">肽鸡蛋</span>？</h2>
+                <p class="text-xl text-gray-600">传统鸡蛋的革新升级，分子级营养吸收</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- 优势1 -->
+                <div class="group relative bg-gradient-to-b from-orange-50 to-white p-8 rounded-2xl border border-orange-100 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="absolute -top-6 left-8 bg-orange-600 text-white w-12 h-12 rounded-xl flex items-center justify-center text-2xl shadow-lg group-hover:scale-110 transition">01</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mt-6 mb-4">超小分子<br>高效吸收</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        普通鸡蛋蛋白需消化分解，肽鸡蛋已预分解为小分子肽（<500Da），无需消化直接吸收，生物利用率提升300%，特别适合消化功能较弱人群。
+                    </p>
+                </div>
+
+                <!-- 优势2 -->
+                <div class="group relative bg-gradient-to-b from-blue-50 to-white p-8 rounded-2xl border border-blue-100 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="absolute -top-6 left-8 bg-blue-600 text-white w-12 h-12 rounded-xl flex items-center justify-center text-2xl shadow-lg group-hover:scale-110 transition">02</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mt-6 mb-4">低敏配方<br>安全无忧</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        酶解工艺破坏致敏蛋白结构，保留营养价值的同时显著降低过敏风险，对鸡蛋过敏人群友好，老人儿童均可安心食用。
+                    </p>
+                </div>
+
+                <!-- 优势3 -->
+                <div class="group relative bg-gradient-to-b from-green-50 to-white p-8 rounded-2xl border border-green-100 hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+                    <div class="absolute -top-6 left-8 bg-green-600 text-white w-12 h-12 rounded-xl flex items-center justify-center text-2xl shadow-lg group-hover:scale-110 transition">03</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mt-6 mb-4">活性保留<br>功能强化</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        保留免疫调节肽、抗氧化肽等生物活性，不仅提供优质蛋白，更具备调节免疫、抗氧化等生理功能，一枚鸡蛋多重功效。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 科学原理 -->
+    <section id="science" class="py-20 bg-gray-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cg%20fill%3D%22%239C92AC%22%20fill-opacity%3D%220.05%22%3E%3Cpath%20d%3D%22M36%2034v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6%2034v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6%204V0H4v4H0v2h4v4h2V6h4V4H6z%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-20"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-black mb-6">生物酶解<br><span class="text-orange-500">黑科技</span></h2>
+                    <p class="text-gray-300 mb-8 text-lg leading-relaxed">
+                        采用食品级蛋白酶定向水解技术，精准切断蛋白质特定肽键，将大分子卵白蛋白（分子量约45kDa）转化为小分子活性肽（<500Da）。
+                    </p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-orange-600 p-2 rounded-lg mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">温和酶解工艺</h4>
+                                <p class="text-gray-400 text-sm">低温酶解，保留营养活性，无化学添加</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-orange-600 p-2 rounded-lg mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">纳米级过滤</h4>
+                                <p class="text-gray-400 text-sm">膜分离技术去除杂质，纯化活性肽</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-orange-600 p-2 rounded-lg mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">活性稳态包埋</h4>
+                                <p class="text-gray-400 text-sm">微胶囊技术保护肽活性，延长保质期</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700">
+                    <h3 class="text-2xl font-bold mb-6 text-center">吸收过程对比</h3>
+                    <div class="space-y-6">
+                        <div class="relative">
+                            <div class="flex items-center mb-2">
+                                <span class="text-gray-400 text-sm w-24">普通鸡蛋</span>
+                                <div class="flex-1 bg-gray-700 rounded-full h-4 overflow-hidden">
+                                    <div class="bg-gray-500 h-full rounded-full" style="width: 30%"></div>
+                                </div>
+                                <span class="ml-3 text-gray-400">30%</span>
+                            </div>
+                            <p class="text-xs text-gray-500 ml-24">需4-6小时消化分解，部分人群吸收不完全</p>
+                        </div>
+                        <div class="relative">
+                            <div class="flex items-center mb-2">
+                                <span class="text-orange-500 font-bold text-sm w-24">肽鸡蛋</span>
+                                <div class="flex-1 bg-gray-700 rounded-full h-4 overflow-hidden">
+                                    <div class="bg-orange-500 h-full rounded-full" style="width: 98%"></div>
+                                </div>
+                                <span class="ml-3 text-orange-500 font-bold">98%</span>
+                            </div>
+                            <p class="text-xs text-orange-400 ml-24">15分钟直接进入血液，无需消化过程</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 p-4 bg-orange-900/30 border border-orange-500/30 rounded-lg">
+                        <div class="flex items-center">
+                            <svg class="w-8 h-8 text-orange-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div>
+                                <div class="font-bold text-orange-400">医学研究证实</div>
+                                <div class="text-sm text-gray-400">小分子肽可通过肠壁直接吸收，不增加消化系统负担</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 营养对比表格 -->
+    <section id="comparison" class="py-20 bg-orange-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-black text-gray-900 mb-4">营养对比</h2>
+                <p class="text-gray-600">每100g含量对比，数据直观可见</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                <table class="w-full">
+                    <thead class="bg-gray-900 text-white">
+                        <tr>
+                            <th class="py-4 px-6 text-left">营养成分</th>
+                            <th class="py-4 px-6 text-center">普通鸡蛋</th>
+                            <th class="py-4 px-6 text-center bg-orange-600">肽鸡蛋</th>
+                            <th class="py-4 px-6 text-center">提升幅度</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4 px-6 font-medium">蛋白质吸收率</td>
+                            <td class="py-4 px-6 text-center text-gray-600">~30%</td>
+                            <td class="py-4 px-6 text-center font-bold text-orange-600 bg-orange-50">98%</td>
+                            <td class="py-4 px-6 text-center text-green-600 font-bold">↑ 226%</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4 px-6 font-medium">氨基肽含量</td>
+                            <td class="py-4 px-6 text-center text-gray-600">微量</td>
+                            <td class="py-4 px-6 text-center font-bold text-orange-600 bg-orange-50">15.2g</td>
+                            <td class="py-4 px-6 text-center text-green-600 font-bold">↑ 显著</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4 px-6 font-medium">消化时间</td>
+                            <td class="py-4 px-6 text-center text-gray-600">4-6小时</td>
+                            <td class="py-4 px-6 text-center font-bold text-orange-600 bg-orange-50">15-30分钟</td>
+                            <td class="py-4 px-6 text-center text-green-600 font-bold">↓ 90%</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4 px-6 font-medium">过敏风险</td>
+                            <td class="py-4 px-6 text-center text-gray-600">中（卵白蛋白致敏）</td>
+                            <td class="py-4 px-6 text-center font-bold text-orange-600 bg-orange-50">极低（酶解去敏）</td>
+                            <td class="py-4 px-6 text-center text-green-600 font-bold">↓ 85%</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="py-4 px-6 font-medium">生物活性肽</td>
+                            <td class="py-4 px-6 text-center text-gray-600">无</td>
+                            <td class="py-4 px-6 text-center font-bold text-orange-600 bg-orange-50">富含（免疫/抗氧化肽）</td>
+                            <td class="py-4 px-6 text-center text-green-600 font-bold">新增</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- 适用人群 -->
+    <section id="crowd" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black text-gray-900 mb-4">适合哪些人？</h2>
+                <p class="text-xl text-gray-600">关爱全家人的营养健康</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="text-center group">
+                    <div class="w-24 h-24 mx-auto bg-blue-100 rounded-full flex items-center justify-center text-4xl mb-4 group-hover:scale-110 transition shadow-lg">👶</div>
+                    <h3 class="font-bold text-lg mb-2">婴幼儿</h3>
+                    <p class="text-sm text-gray-600">消化系统未发育完全，需要预消化蛋白</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-24 h-24 mx-auto bg-green-100 rounded-full flex items-center justify-center text-4xl mb-4 group-hover:scale-110 transition shadow-lg">👴</div>
+                    <h3 class="font-bold text-lg mb-2">中老年人</h3>
+                    <p class="text-sm text-gray-600">消化功能减退，需高效补充营养</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-24 h-24 mx-auto bg-purple-100 rounded-full flex items-center justify-center text-4xl mb-4 group-hover:scale-110 transition shadow-lg">🏥</div>
+                    <h3 class="font-bold text-lg mb-2">术后恢复</h3>
+                    <p class="text-sm text-gray-600">急需优质蛋白修复组织，但消化能力弱</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-24 h-24 mx-auto bg-orange-100 rounded-full flex items-center justify-center text-4xl mb-4 group-hover:scale-110 transition shadow-lg">💪</div>
+                    <h3 class="font-bold text-lg mb-2">健身人群</h3>
+                    <p class="text-sm text-gray-600">快速补充蛋白质，促进肌肉合成</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-black text-orange-600 mb-4">肽鸡蛋</h3>
+                    <p class="text-gray-400 text-sm">科技赋能营养，健康守护全家。致力于提供优质蛋白质解决方案。</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">联系我们</h4>
+                    <p class="text-gray-400 text-sm mb-2">客服热线：400-XXX-XXXX</p>
+                    <p class="text-gray-400 text-sm mb-2">微信：peptide_egg</p>
+                    <p class="text-gray-400 text-sm">地址：XX省XX市XX区XX路XX号</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">扫码关注</h4>
+                    <div class="w-24 h-24 bg-white rounded-lg flex items-center justify-center text-gray-900 font-bold text-xs">
+                        [公众号二维码]
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500 text-sm">
+                © 2026 肽鸡蛋科技. All rights reserved. | 本产品为食品，不能代替药物治疗
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
